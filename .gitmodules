@@ -1,0 +1,9 @@
+[submodule "NBA_Predictions"]
+	path = NBA_Predictions
+	url = https://github.com/bmart231/NBA_Predictions.git
+[submodule "PyTrade"]
+	path = PyTrade
+	url = https://github.com/bmart231/PyTrade.git
+[submodule "gcal-screenshot-importer"]
+	path = gcal-screenshot-importer
+	url = https://github.com/bmart231/gcal-screenshot-importer.git
